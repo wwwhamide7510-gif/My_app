@@ -1,14 +1,31 @@
 {
-  "background_color": "#ffffff",
-  "dir": "auto",
-  "display": "standalone",
-  "name": "My app",
-  "orientation": "any",
-  "scope": "/My_app/",
-  "short_name": "My app",
-  "start_url": "/My_app/",
-  "theme_color": "#ffffff",
-  "id": "https://wwhamide7510-gif.github.io/My_app/",
-  "description": "My App Android Application",
-  "lang": "fa"
+ "name": "دفتر فروش",
+ "short_name": "دفتر فروش",
+ "lang": "fa",
+ "dir": "rtl",
+ "start_url": "./index.html",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#f5f2f3",
+ "theme_color": "#5b2a57",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
 }
